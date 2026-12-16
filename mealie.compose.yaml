@@ -11,6 +11,8 @@ services:
           memory: 1000M # 
     volumes:
       - /docker/mealie:/app/data/
+    labels:
+      - backup.stop=true
     environment:
       # Set Backend ENV Variables Here
       ALLOW_SIGNUP: "false"
